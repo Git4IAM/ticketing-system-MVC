@@ -11,7 +11,7 @@ export const Route = createRootRoute({
                 <nav>
                     <Link to="/">Dashboard</Link>
                     {' | '}
-                    <Link to="/Tickets"></Link>
+                    <Link to="/tickets">Tickets</Link>
                 </nav>
             </header>
             
